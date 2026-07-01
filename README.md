@@ -1,4 +1,4 @@
-# 🍽️ Французские десерты — Food Ordering App
+# 🍽️ Food Ordering App
 
 <img width="1250" height="455" alt="Screens preview" src="dessert_food_app_mockup.png" />
 <img width="1250" height="445" alt="dessert_food_app_mockup" src="https://github.com/user-attachments/assets/160c504e-280c-45d0-bc7a-a2071d0ca16d" />
