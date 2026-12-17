@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'pages/home_page.dart';
-
+// GitHub update test
 void main() {
   // Flutter-дің ішкі жүйелері толық іске қосылғанына көз жеткізу
   // Бұл әсіресе JSON және SharedPreferences-пен жұмыс істегенде маңызды
